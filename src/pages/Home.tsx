@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { MathMotif } from "../components/MathMotif";
 import { SectionHeading } from "../components/SectionHeading";
 import { CourseCard } from "../components/CourseCard";
-import { TestimonialCard } from "../components/TestimonialCard";
 import { FAQAccordion } from "../components/FAQAccordion";
 import { CTASection } from "../components/CTASection";
 import {
@@ -11,11 +10,11 @@ import {
   vedicBenefits,
   howItWorks,
   onlineClassFeatures,
-  testimonials,
   faqs,
   schoolCourses,
   vedicCourse,
   siteConfig,
+  teacher,
 } from "../data/siteConfig";
 
 export function Home() {
@@ -112,9 +111,11 @@ export function Home() {
       {/* TEACHER TEASER */}
       <section className="bg-navy-700 bg-graph-dark py-16 sm:py-20">
         <div className="container-page grid items-center gap-10 lg:grid-cols-[220px,1fr]">
-          <div className="mx-auto flex h-52 w-52 items-center justify-center rounded-full border-4 border-gold-600/40 bg-navy-600 text-cream/60 lg:mx-0">
-            Photo placeholder
-          </div>
+          <img
+            src="/muskan-taneja.jpg"
+            alt={teacher.photoAlt}
+            className="mx-auto h-52 w-52 rounded-full border-4 border-gold-600/40 object-cover lg:mx-0"
+          />
           <div>
             <p className="font-medium text-gold-400">Meet Your Teacher</p>
             <h2 className="mt-2 font-display text-3xl font-semibold text-cream sm:text-4xl">
@@ -202,23 +203,6 @@ export function Home() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      {/* TESTIMONIALS PREVIEW */}
-      <section className="bg-mist py-16 sm:py-20">
-        <div className="container-page">
-          <SectionHeading heading="What Parents & Students Say" align="center" />
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {testimonials.slice(0, 3).map((t) => (
-              <TestimonialCard key={t.attribution} testimonial={t} />
-            ))}
-          </div>
-          <div className="mt-8 text-center">
-            <Link to="/testimonials" className="text-[15px] font-medium text-navy-700 underline underline-offset-4">
-              Read more testimonials
-            </Link>
-          </div>
         </div>
       </section>
 

@@ -6,7 +6,6 @@ import { About } from "./pages/About";
 import { Courses } from "./pages/Courses";
 import { SchoolMaths } from "./pages/SchoolMaths";
 import { VedicMaths } from "./pages/VedicMaths";
-import { Testimonials } from "./pages/Testimonials";
 import { FAQ } from "./pages/FAQ";
 import { Contact } from "./pages/Contact";
 import { NotFound } from "./pages/NotFound";
@@ -30,7 +29,6 @@ export default function App() {
           <Route path="/courses" element={<Courses />} />
           <Route path="/school-maths" element={<SchoolMaths />} />
           <Route path="/vedic-maths" element={<VedicMaths />} />
-          <Route path="/testimonials" element={<Testimonials />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />

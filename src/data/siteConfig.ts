@@ -11,10 +11,7 @@ export const siteConfig = {
   phone: "+91 97624 52056",
   whatsapp: "919762452056", // digits only, with country code, no + or spaces
   email: "mathlete1105@gmail.com",
-  instagramUrl: "https://instagram.com/numeramaths",
-  facebookUrl: "https://facebook.com/numeramaths",
-  youtubeUrl: "https://youtube.com/@numeramaths",
-  location: "Online Classes — students can join from anywhere in the world",
+  location: "Online and offline classes. Online students can join from anywhere in the world.",
   internationalNote:
     "International students welcome — rates for students outside India are quoted in your local currency on request.",
 
@@ -27,7 +24,7 @@ export const siteConfig = {
 export const teacher = {
   name: "Muskan Taneja",
   photoAlt: "Photograph of Muskan Taneja, Mathematics teacher",
-  qualification: "[e.g. M.Sc. Mathematics, B.Ed.]",
+  qualification: "B.Sc. Mathematics, M.Sc. Mathematics, B.Ed.",
   experience: "9+ years of teaching experience",
   specialisation:
     "Specialises in building conceptual clarity in Algebra, Geometry and Arithmetic for middle and senior school students, alongside Vedic Maths for faster mental calculation.",
@@ -195,33 +192,8 @@ export type Testimonial = {
   attribution: string;
 };
 
-export const testimonials: Testimonial[] = [
-  {
-    quote:
-      "Maths became much easier once my daughter understood the concepts properly. Her confidence has improved tremendously.",
-    attribution: "Parent of Class 9 Student",
-  },
-  {
-    quote:
-      "My son used to dread Maths homework. Now he sits down and works through problems on his own before asking for help.",
-    attribution: "Parent of Class 7 Student",
-  },
-  {
-    quote:
-      "The Vedic Maths sessions genuinely made calculations quicker for me, and I make far fewer silly mistakes in tests now.",
-    attribution: "Class 8 Student",
-  },
-  {
-    quote:
-      "I liked that every class started with 'why' before 'how'. It made formulas easier to remember because they finally made sense.",
-    attribution: "Class 10 Student",
-  },
-  {
-    quote:
-      "As a working parent, I appreciated the regular updates on where my child was struggling and what we could do at home.",
-    attribution: "Parent of Class 6 Student",
-  },
-];
+// Add only real feedback that you have permission to publish.
+export const testimonials: Testimonial[] = [];
 
 export type FAQItem = { question: string; answer: string };
 
@@ -244,7 +216,7 @@ export const faqs: FAQItem[] = [
   },
   {
     question: "Are classes online?",
-    answer: "Classes are conducted online through live, interactive sessions. Offline options may also be available — do ask when you enquire.",
+    answer: "Classes are available both online, through live interactive sessions, and offline. Contact us for offline class details.",
   },
   {
     question: "Do you offer individual classes?",
@@ -268,7 +240,7 @@ export const faqs: FAQItem[] = [
   },
   {
     question: "How long is each class?",
-    answer: "Class duration is confirmed at the time of enrolment based on the course and age group. [Add your standard duration here]",
+    answer: "Each class is 1 hour.",
   },
   {
     question: "How can I enrol?",
@@ -286,7 +258,6 @@ export const navLinks = [
   { label: "Courses", to: "/courses" },
   { label: "School Maths", to: "/school-maths" },
   { label: "Vedic Maths", to: "/vedic-maths" },
-  { label: "Testimonials", to: "/testimonials" },
   { label: "FAQ", to: "/faq" },
   { label: "Contact", to: "/contact" },
 ];

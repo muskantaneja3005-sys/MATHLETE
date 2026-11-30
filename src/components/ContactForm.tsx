@@ -74,7 +74,6 @@ export function ContactForm() {
     );
 
     setStatus("success");
-    setForm(initialState);
   }
 
   const inputClass =
@@ -181,7 +180,7 @@ export function ContactForm() {
 
       {status === "success" && (
         <p role="status" className="rounded-xl bg-navy-50 px-4 py-3 text-[14px] text-navy-700">
-          Thank you! Your enquiry has been recorded. We'll get in touch shortly to confirm your demo class.
+          Almost done! Please press Send in WhatsApp to complete your demo booking. If WhatsApp did not open, tap the button again.
         </p>
       )}
       {status === "error" && (

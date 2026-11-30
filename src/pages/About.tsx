@@ -21,11 +21,11 @@ export function About() {
 
       <section className="py-16 sm:py-20">
         <div className="container-page grid gap-10 lg:grid-cols-[280px,1fr]">
-          <div className="mx-auto flex h-64 w-64 items-center justify-center rounded-3xl border border-navy-100 bg-mist text-center text-sm text-navy-400 lg:mx-0">
-            {teacher.photoAlt}
-            <br />
-            (Add teacher photograph here)
-          </div>
+          <img
+            src="/muskan-taneja.jpg"
+            alt={teacher.photoAlt}
+            className="mx-auto h-64 w-64 rounded-3xl border border-navy-100 object-cover lg:mx-0"
+          />
 
           <div className="space-y-6">
             <div>
