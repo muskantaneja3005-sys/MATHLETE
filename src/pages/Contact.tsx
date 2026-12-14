@@ -1,5 +1,4 @@
 import { ContactForm } from "../components/ContactForm";
-import { InternationalRates } from "../components/InternationalRates";
 import { siteConfig } from "../data/siteConfig";
 
 export function Contact() {
@@ -53,12 +52,6 @@ export function Contact() {
           </div>
         </div>
       </section>
-
-      <section className="pb-16 sm:pb-20">
-        <div className="container-page">
-          <InternationalRates />
-        </div>
-      </section>
     </>
   );
 }
@@ -91,3 +84,4 @@ function ContactDetail({
     content
   );
 }
+      
