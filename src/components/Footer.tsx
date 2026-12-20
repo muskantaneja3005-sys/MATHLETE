@@ -28,6 +28,8 @@ export function Footer() {
             <li><Link to="/school-maths" className="hover:text-cream">Class 9</Link></li>
             <li><Link to="/school-maths" className="hover:text-cream">Class 10</Link></li>
             <li><Link to="/vedic-maths" className="hover:text-cream">Vedic Maths</Link></li>
+            <li><Link to="/online-icse-maths-class-10" className="hover:text-cream">Online ICSE Maths, Class 10</Link></li>
+            <li><Link to="/online-ib-maths-tuition" className="hover:text-cream">Online IB Maths Tuition</Link></li>
           </ul>
         </div>
 
