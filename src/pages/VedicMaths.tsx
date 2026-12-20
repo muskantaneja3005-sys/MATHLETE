@@ -9,7 +9,7 @@ export function VedicMaths() {
       <section className="bg-graph border-b border-navy-100 py-16 sm:py-20">
         <div className="container-page grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <p className="font-medium text-gold-700">Vedic Maths</p>
+            <p className="font-medium text-gold-700">Online Vedic Maths Classes for Kids</p>
             <h1 className="mt-2 font-display text-4xl font-semibold text-navy-700 sm:text-5xl">
               Make Calculations Faster With Vedic Maths
             </h1>
